@@ -55,7 +55,7 @@ No installation, server configuration or build step is required. Internet access
 Search all files for `[PLACEHOLDER:` to find every item below.
 
 - [x] **Contact details** — office address is Gat No 495, Jadhav Wadi, Chikhali, Pimpri-Chinchwad, Maharashtra 411062 in `contact.html` and the footer. Email and phone are set to `omkarenterprises1330@gmail.com` and `+91 91373 34292`.
-- [ ] **Social links** — LinkedIn currently uses the fallback URL `https://www.linkedin.com/` in every footer, the LinkedIn contact card, and Organization `sameAs`; replace it with the real company page URL when available. GitHub is set to `https://github.com/omkarsoftwarestudio`.
+- [x] **Social links** — LinkedIn points to `https://www.linkedin.com/company/omkar-software-studio` in every footer, the LinkedIn contact card, and Organization `sameAs`. GitHub is set to `https://github.com/omkarsoftwarestudio`.
 - [ ] **Company identity** — official logo is `assets/images/logo.jpeg`; generated mark and favicons live in `assets/`.
 - [ ] **Team** — the six profiles on `about.html` use real names, roles and role-based bios; add photos if desired.
 - [ ] **Legal text** — have `privacy.html` and `terms.html` reviewed and rewritten by a qualified legal professional; add effective dates, legal entity name and jurisdiction.
