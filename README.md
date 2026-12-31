@@ -2,7 +2,7 @@
 
 ## Project overview
 
-A complete, responsive, multi-page marketing website for Omkar Software Studio, a custom software development company based in Mumbai, India.
+A complete, responsive, multi-page marketing website for Omkar Software Studio, a custom software development company based in Pimpri-Chinchwad, India.
 
 Built with plain HTML5, CSS and vanilla JavaScript. No frameworks, build tools, package managers or JavaScript libraries are used. Graphics are inline SVG or CSS; the only external resource is Google Fonts.
 
@@ -54,7 +54,7 @@ No installation, server configuration or build step is required. Internet access
 
 Search all files for `[PLACEHOLDER:` to find every item below.
 
-- [ ] **Contact details** — street address and state / pin code in `contact.html` and the footer. Email and phone are set to `omkarenterprises1330@gmail.com` and `+91 91373 34292`.
+- [x] **Contact details** — office address is Gat No 495, Jadhav Wadi, Chikhali, Pimpri-Chinchwad, Maharashtra 411062 in `contact.html` and the footer. Email and phone are set to `omkarenterprises1330@gmail.com` and `+91 91373 34292`.
 - [ ] **Social links** — LinkedIn currently uses the fallback URL `https://www.linkedin.com/` in every footer, the LinkedIn contact card, and Organization `sameAs`; replace it with the real company page URL when available. GitHub is set to `https://github.com/omkarsoftwarestudio`.
 - [ ] **Company identity** — official logo is `assets/images/logo.jpeg`; generated mark and favicons live in `assets/`.
 - [ ] **Team** — the six profiles on `about.html` use real names, roles and role-based bios; add photos if desired.
